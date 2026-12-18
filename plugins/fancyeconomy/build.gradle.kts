@@ -21,7 +21,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.+")
+    compileOnly("io.papermc.paper:paper-api:26.4.1.build.+")
 
     implementation(project(":libraries:common"))
     implementation(project(":libraries:jdb"))
@@ -34,8 +34,8 @@ dependencies {
 
     compileOnly("me.clip:placeholderapi:2.11.5")
 
-    implementation("io.github.revxrsal:lamp.common:4.0.0-rc.18")
-    implementation("io.github.revxrsal:lamp.bukkit:4.0.0-rc.18")
+    implementation("io.github.revxrsal:lamp.common:4.0.2-fancy-SNAPSHOT")
+    implementation("io.github.revxrsal:lamp.bukkit:4.0.2-fancy-SNAPSHOT")
 }
 
 paper {
@@ -67,8 +67,8 @@ java {
 
 tasks {
     runServer {
-        minecraftVersion("26.4-snapshot-8")
-        serverJar(file("/Users/oliver/Workspace/paper/paper-server/build/libs/paper-bundler-26.4-snapshot-8.build.1-alpha.jar"))
+        minecraftVersion("26.4.1")
+        //serverJar(file("/Users/oliver/Workspace/paper/paper-server/build/libs/paper-bundler-26.4-pre-1.build.1-alpha.jar"))
     }
 
     shadowJar {
